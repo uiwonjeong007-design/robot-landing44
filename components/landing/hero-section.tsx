@@ -3,7 +3,7 @@
 import React from "react";
 import { SplineScene } from "@/components/ui/splite";
 import { Spotlight } from "@/components/ui/spotlight";
-import { ParticleWord } from "@/components/landing/particle-word";
+import { MorphingText } from "@/components/ui/morphing-text";
 
 interface HeroSectionProps {
   onStartCoding: () => void;
@@ -13,7 +13,7 @@ interface HeroSectionProps {
 const SPLINE_SCENE_URL =
   "https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode";
 
-const DYNAMIC_WORDS = ["Vibe.", "Instinct.", "Intent.", "Mind."] as const;
+const DYNAMIC_WORDS: string[] = ["Vibe.", "Instinct.", "Intent.", "Mind."];
 
 function HeroSplineFallback() {
   return (
@@ -72,11 +72,14 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
               <span>VibeCoding 2.0 is Here</span>
             </div>
 
-            {/* Primary H1 with Canvas Particle Word */}
+            {/* Primary H1 with Morphing Text */}
             <h1 className="mt-7 text-[2.65rem] leading-[1.05] font-bold tracking-[-0.038em] text-slate-950 sm:text-[3.6rem] lg:text-[4rem] xl:text-[4.4rem]">
               <span className="block">Code with your</span>
               <span className="mt-1 block">
-                <ParticleWord words={DYNAMIC_WORDS} intervalMs={3000} />
+                <MorphingText
+                  texts={DYNAMIC_WORDS}
+                  className="mx-0 h-[1.18em] max-w-[460px] text-left text-[1em] leading-[1.05] font-bold tracking-[-0.035em] text-[#ea580c] select-none md:h-[1.18em] lg:text-[1em]"
+                />
               </span>
             </h1>
 

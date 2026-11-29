@@ -168,7 +168,7 @@ const DEMO_STEPS = [
   {
     step: "02",
     label: "Component Synthesis",
-    prompt: "ParticleWord + SplineScene + Spotlight + Card",
+    prompt: "MorphingText + SplineScene + Spotlight + Card",
     detail: "TypeScript와 shadcn 규격에 맞춘 모듈형 컴포넌트를 자동 조합합니다.",
   },
   {
