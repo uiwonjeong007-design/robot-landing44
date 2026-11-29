@@ -82,9 +82,9 @@ const CODE_LINES = [
 const TOKEN_CLASSES: Record<string, string> = {
   comment: "text-slate-400 italic",
   symbol: "text-slate-950 font-semibold",
-  method: "text-blue-600 font-medium",
+  method: "text-orange-600 font-medium",
   key: "text-slate-700",
-  string: "text-slate-900 bg-blue-100/70 px-1 py-0.5 rounded",
+  string: "text-slate-900 bg-orange-100/70 px-1 py-0.5 rounded",
   punct: "text-slate-500",
 };
 
@@ -130,7 +130,7 @@ export function FeatureSection() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Left Column: Editorial Headline & Feature Selector */}
           <div className="lg:col-span-5">
-            <p className="text-[12px] font-semibold tracking-[0.14em] text-blue-600 uppercase">
+            <p className="text-[12px] font-semibold tracking-[0.14em] text-orange-600 uppercase">
               Intent-First Workflow
             </p>
             <h2 className="mt-3 text-[2rem] leading-[1.18] font-bold tracking-[-0.03em] text-slate-950 sm:text-[2.45rem]">
@@ -163,8 +163,8 @@ export function FeatureSection() {
                           <span
                             className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border transition-colors ${
                               isActive
-                                ? "border-blue-400 bg-blue-50 text-blue-600"
-                                : "border-[#c9b79a] bg-[#fcf9f2] text-slate-500"
+                                ? "border-orange-500 bg-orange-50 text-orange-600"
+                                : "border-orange-300 bg-orange-50/75 text-orange-600"
                             }`}
                           >
                             <svg
@@ -189,7 +189,7 @@ export function FeatureSection() {
                         <span
                           className={`h-1.5 w-1.5 rounded-full transition-opacity ${
                             isActive
-                              ? "bg-blue-500 opacity-100"
+                              ? "bg-orange-500 opacity-100"
                               : "bg-slate-400 opacity-0"
                           }`}
                         />
@@ -224,8 +224,8 @@ export function FeatureSection() {
                   </div>
 
                   <div className="flex items-center gap-2.5">
-                    <span className="hidden items-center gap-1.5 rounded-full border border-[#cfa87b] bg-blue-50 px-2.5 py-0.5 text-[11px] font-medium text-blue-700 sm:inline-flex">
-                      <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+                    <span className="hidden items-center gap-1.5 rounded-full border border-[#cfa87b] bg-orange-50 px-2.5 py-0.5 text-[11px] font-medium text-orange-700 sm:inline-flex">
+                      <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
                       Agent Ready
                     </span>
                     <button
@@ -266,7 +266,7 @@ export function FeatureSection() {
                 {/* Synced Output Status Strip */}
                 <div className="flex flex-col justify-between gap-2 border-t border-[#d4c4a8] bg-[#f4ecdd] px-5 py-3.5 sm:flex-row sm:items-center">
                   <div className="flex items-center gap-2 text-[12px] text-slate-600">
-                    <span className="h-2 w-2 rounded-full bg-blue-500" />
+                    <span className="h-2 w-2 rounded-full bg-orange-500" />
                     <span className="font-medium text-slate-950">
                       {activeFeature.title}
                     </span>

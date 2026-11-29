@@ -18,7 +18,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-[12px] font-semibold tracking-[0.14em] text-blue-600 uppercase">
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-orange-600 uppercase">
             Pricing
           </p>
           <h2 className="mt-3 text-[1.95rem] leading-[1.2] font-bold tracking-[-0.03em] text-slate-950 sm:text-[2.35rem]">

@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { BrandMark } from "@/components/brand-mark";
 
 interface NavbarProps {
   onOpenAccess: () => void;
@@ -29,23 +30,7 @@ export function Navbar({ onOpenAccess }: NavbarProps) {
           href="/"
           className="group inline-flex items-center gap-2.5 text-[15px] font-semibold tracking-[-0.02em] text-slate-950"
         >
-          <span className="relative flex h-7 w-7 items-center justify-center rounded-lg border border-slate-300 bg-slate-950 text-white shadow-xs transition-transform duration-200 group-hover:scale-[1.03]">
-            <svg
-              viewBox="0 0 20 20"
-              fill="none"
-              className="h-4 w-4"
-              aria-hidden="true"
-            >
-              <path
-                d="M4.5 5.5L9.5 14.5L12.5 8.5L15.5 5.5"
-                stroke="currentColor"
-                strokeWidth="1.75"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <circle cx="15.5" cy="5.5" r="1.5" fill="#60A5FA" />
-            </svg>
-          </span>
+          <BrandMark className="h-8 w-8 transition-transform duration-200 group-hover:scale-[1.04]" />
           <span>VibeCoding</span>
         </Link>
 

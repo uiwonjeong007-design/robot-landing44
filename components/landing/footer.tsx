@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import { BrandMark } from "@/components/brand-mark";
 
 interface FooterProps {
   onOpenAccess: () => void;
@@ -22,23 +23,7 @@ export function Footer({ onOpenAccess }: FooterProps) {
               href="/"
               className="inline-flex items-center gap-2.5 text-[15px] font-semibold tracking-[-0.02em] text-slate-950"
             >
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-slate-300 bg-slate-950 text-white">
-                <svg
-                  viewBox="0 0 20 20"
-                  fill="none"
-                  className="h-4 w-4"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M4.5 5.5L9.5 14.5L12.5 8.5L15.5 5.5"
-                    stroke="currentColor"
-                    strokeWidth="1.75"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                  <circle cx="15.5" cy="5.5" r="1.5" fill="#60A5FA" />
-                </svg>
-              </span>
+              <BrandMark className="h-8 w-8" />
               <span>VibeCoding</span>
             </Link>
 
@@ -85,7 +70,7 @@ export function Footer({ onOpenAccess }: FooterProps) {
                 <button
                   type="button"
                   onClick={onOpenAccess}
-                  className="font-medium text-slate-900 transition-colors hover:text-blue-600"
+                  className="font-medium text-slate-900 transition-colors hover:text-orange-600"
                 >
                   Get Access
                 </button>
@@ -127,7 +112,7 @@ export function Footer({ onOpenAccess }: FooterProps) {
                 <dd>
                   <a
                     href="mailto:hello@vibecoding.dev"
-                    className="text-slate-700 transition-colors hover:text-blue-600"
+                    className="text-slate-700 transition-colors hover:text-orange-600"
                   >
                     hello@vibecoding.dev
                   </a>

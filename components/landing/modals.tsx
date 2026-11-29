@@ -54,8 +54,8 @@ export function AccessModal({ open, initialPlan, onClose }: AccessModalProps) {
       >
         <div className="flex items-start justify-between gap-4 border-b border-[#d4c4a8] pb-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[0.12em] text-blue-600 uppercase">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+            <span className="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[0.12em] text-orange-600 uppercase">
+              <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
               VibeCoding 2.0
             </span>
             <h3
@@ -118,7 +118,7 @@ export function AccessModal({ open, initialPlan, onClose }: AccessModalProps) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="name@company.com"
-                className="mt-1.5 w-full rounded-xl border border-[#c9b79a] bg-[#f8f3e9] px-3.5 py-2.5 text-[14px] text-slate-950 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none"
+                className="mt-1.5 w-full rounded-xl border border-[#c9b79a] bg-[#f8f3e9] px-3.5 py-2.5 text-[14px] text-slate-950 placeholder:text-slate-400 focus:border-orange-500 focus:outline-none"
               />
             </div>
 
@@ -135,7 +135,7 @@ export function AccessModal({ open, initialPlan, onClose }: AccessModalProps) {
                 value={intent}
                 onChange={(e) => setIntent(e.target.value)}
                 placeholder="예: 3D 인터랙티브 제품 랜딩페이지"
-                className="mt-1.5 w-full rounded-xl border border-[#c9b79a] bg-[#f8f3e9] px-3.5 py-2.5 text-[14px] text-slate-950 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none"
+                className="mt-1.5 w-full rounded-xl border border-[#c9b79a] bg-[#f8f3e9] px-3.5 py-2.5 text-[14px] text-slate-950 placeholder:text-slate-400 focus:border-orange-500 focus:outline-none"
               />
             </div>
 
@@ -212,8 +212,8 @@ export function DemoModal({ open, onClose, onProceedAccess }: DemoModalProps) {
       >
         <div className="flex items-start justify-between gap-4 border-b border-[#d4c4a8] pb-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[0.12em] text-blue-600 uppercase">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+            <span className="inline-flex items-center gap-1.5 text-[11.5px] font-semibold tracking-[0.12em] text-orange-600 uppercase">
+              <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
               Interactive Walkthrough
             </span>
             <h3
@@ -263,7 +263,7 @@ export function DemoModal({ open, onClose, onProceedAccess }: DemoModalProps) {
         </div>
 
         <div className="mt-5 rounded-2xl border border-[#c9b79a] bg-[#f4ecdd] p-5">
-          <div className="font-mono text-[12px] text-blue-700">
+          <div className="font-mono text-[12px] text-orange-700">
             {active.prompt}
           </div>
           <p className="mt-3 text-[14px] leading-[1.65] text-slate-700">

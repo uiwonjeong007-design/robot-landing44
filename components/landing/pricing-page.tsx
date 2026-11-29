@@ -55,7 +55,7 @@ export function PricingPageClient() {
           {/* Header */}
           <div className="mx-auto max-w-2xl text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#c9b79a] bg-[#fcf9f2] px-3.5 py-1 text-[12px] font-medium text-slate-700">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+              <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
               <span>VibeCoding Pricing</span>
             </div>
 

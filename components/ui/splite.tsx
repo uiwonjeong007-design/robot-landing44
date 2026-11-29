@@ -85,7 +85,7 @@ function DefaultLoadingFallback({ className }: { className?: string }) {
       )}
     >
       <div className="flex flex-col items-center gap-3">
-        <span className="h-7 w-7 animate-spin rounded-full border-2 border-slate-300/60 border-t-blue-500" />
+        <span className="h-7 w-7 animate-spin rounded-full border-2 border-slate-300/60 border-t-orange-500" />
         <span className="text-[11px] font-medium tracking-[0.14em] text-slate-400 uppercase">
           Loading 3D Core
         </span>
@@ -103,8 +103,8 @@ function DefaultErrorFallback({ className }: { className?: string }) {
       )}
     >
       <div className="relative flex h-28 w-28 items-center justify-center rounded-full border border-slate-200/80 bg-[#f8f3e9]/80 shadow-sm">
-        <div className="h-16 w-16 rounded-full border border-blue-200/80 bg-blue-50/60" />
-        <div className="absolute h-3 w-3 rounded-full bg-blue-500/80" />
+        <div className="h-16 w-16 rounded-full border border-orange-200/80 bg-orange-50/60" />
+        <div className="absolute h-3 w-3 rounded-full bg-orange-500/80" />
       </div>
       <p className="mt-5 text-sm font-medium text-slate-700">
         Interactive 3D Preview

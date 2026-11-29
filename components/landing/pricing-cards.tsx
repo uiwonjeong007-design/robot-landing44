@@ -73,7 +73,7 @@ export function PricingCards({ onSelectPlan }: PricingCardsProps) {
                   <span
                     className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${
                       plan.featured
-                        ? "border-[#cfa87b] bg-blue-50 text-blue-700"
+                        ? "border-[#cfa87b] bg-orange-50 text-orange-700"
                         : "border-[#c9b79a] bg-[#f2eadb] text-slate-700"
                     }`}
                   >
@@ -112,13 +112,7 @@ export function PricingCards({ onSelectPlan }: PricingCardsProps) {
                   key={feat}
                   className="flex items-start gap-3 py-3.5 text-[14px] leading-[1.55] text-slate-700"
                 >
-                  <span
-                    className={`mt-0.5 flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full border ${
-                      plan.featured
-                        ? "border-[#cfa87b] bg-blue-50 text-blue-600"
-                        : "border-[#c9b79a] bg-[#f2eadb] text-slate-700"
-                    }`}
-                  >
+                  <span className="mt-0.5 flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full border border-orange-400 bg-orange-50 text-orange-600">
                     <svg
                       viewBox="0 0 12 12"
                       fill="none"

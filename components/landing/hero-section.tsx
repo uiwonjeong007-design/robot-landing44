@@ -19,9 +19,9 @@ function HeroSplineFallback() {
   return (
     <div className="flex h-full w-full flex-col items-center justify-center p-8 text-center">
       <div className="relative flex h-36 w-36 items-center justify-center rounded-full border border-slate-700/60 bg-slate-900/70">
-        <div className="h-24 w-24 rounded-full border border-blue-400/30 bg-blue-500/10" />
-        <div className="h-10 w-10 rounded-full border border-blue-300/50 bg-blue-400/20" />
-        <span className="absolute h-2.5 w-2.5 rounded-full bg-blue-400" />
+        <div className="h-24 w-24 rounded-full border border-orange-400/30 bg-orange-500/10" />
+        <div className="h-10 w-10 rounded-full border border-orange-300/50 bg-orange-400/20" />
+        <span className="absolute h-2.5 w-2.5 rounded-full bg-orange-400" />
       </div>
       <p className="mt-6 text-xs font-medium tracking-[0.16em] text-slate-300 uppercase">
         Interactive 3D Core
@@ -37,7 +37,7 @@ function HeroSplineLoading() {
   return (
     <div className="flex h-full w-full items-center justify-center">
       <div className="flex flex-col items-center gap-3">
-        <span className="h-7 w-7 animate-spin rounded-full border-2 border-slate-700 border-t-blue-400" />
+        <span className="h-7 w-7 animate-spin rounded-full border-2 border-slate-700 border-t-orange-400" />
         <span className="text-[11px] font-medium tracking-[0.16em] text-slate-400 uppercase">
           Initializing 3D
         </span>
@@ -68,7 +68,7 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
           <div className="relative z-10 max-w-2xl lg:col-span-6">
             {/* Release Badge */}
             <div className="inline-flex items-center gap-2 rounded-full border border-[#c9b79a] bg-[#fcf9f2]/95 px-3.5 py-1.5 text-[12px] font-medium tracking-[-0.01em] text-slate-700 shadow-[0_1px_2px_rgba(41,38,32,0.06)] backdrop-blur-xs">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
+              <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
               <span>VibeCoding 2.0 is Here</span>
             </div>
 
@@ -118,7 +118,7 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
                 onClick={onWatchDemo}
                 className="inline-flex items-center gap-2.5 rounded-full border border-[#c9b79a] bg-[#fcf9f2] px-6 py-3.5 text-[14.5px] font-medium tracking-[-0.01em] text-slate-900 transition-all duration-200 hover:border-slate-400 hover:bg-slate-100"
               >
-                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-slate-100 text-slate-800">
+                <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#ea580c] bg-orange-50 text-[#ea580c]">
                   <svg
                     viewBox="0 0 12 12"
                     fill="currentColor"
@@ -167,7 +167,7 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
 
               {/* Subtle desktop viewport label */}
               <div className="pointer-events-none absolute bottom-4 left-5 z-20 hidden items-center gap-2 rounded-full border border-white/10 bg-slate-950/65 px-3 py-1.5 backdrop-blur-md lg:inline-flex">
-                <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
+                <span className="h-1.5 w-1.5 rounded-full bg-orange-400" />
                 <span className="text-[11px] font-medium tracking-[0.04em] text-slate-200">
                   Interactive 3D · Move cursor to interact
                 </span>

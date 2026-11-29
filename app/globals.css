@@ -15,10 +15,10 @@
   --muted: #f1ebdf;
   --muted-foreground: #625746;
   --accent: #f5eadb;
-  --accent-foreground: #72432a;
+  --accent-foreground: #c2410c;
   --border: #c9b79a;
   --input: #c9b79a;
-  --ring: #a86f3e;
+  --ring: #ea580c;
 }
 
 @theme inline {
@@ -33,17 +33,17 @@
   --color-slate-800: #342f28;
   --color-slate-900: #292620;
   --color-slate-950: #211e19;
-  --color-blue-50: #f5eadb;
-  --color-blue-100: #efddc5;
-  --color-blue-200: #dfc09a;
-  --color-blue-300: #d0a674;
-  --color-blue-400: #bc8954;
-  --color-blue-500: #a86f3e;
-  --color-blue-600: #8e5832;
-  --color-blue-700: #72432a;
-  --color-blue-800: #5d3826;
-  --color-blue-900: #492d22;
-  --color-blue-950: #352218;
+  --color-orange-50: #fff7ed;
+  --color-orange-100: #ffedd5;
+  --color-orange-200: #fed7aa;
+  --color-orange-300: #fdba74;
+  --color-orange-400: #fb923c;
+  --color-orange-500: #f97316;
+  --color-orange-600: #ea580c;
+  --color-orange-700: #c2410c;
+  --color-orange-800: #9a3412;
+  --color-orange-900: #7c2d12;
+  --color-orange-950: #431407;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
