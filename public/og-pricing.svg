@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(290 245 -260 308 1000 90)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8B27B" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#E8B27B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="60" x2="1140" y1="40" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCF8EF"/>
+      <stop offset="1" stop-color="#F2EADB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="36" fill="url(#paper)"/>
+  <rect width="1200" height="630" rx="36" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="26" stroke="#D4C4A8" stroke-width="2"/>
+  <path d="M96 100h48" stroke="#EA580C" stroke-width="7" stroke-linecap="round"/>
+  <text x="96" y="165" fill="#392D23" font-family="Arial, 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" letter-spacing="1.5">VIBECODING</text>
+  <text x="96" y="290" fill="#392D23" font-family="Arial, 'Malgun Gothic', sans-serif" font-size="64" font-weight="700">필요한 만큼의 제작</text>
+  <text x="96" y="376" fill="#C2410C" font-family="Arial, 'Malgun Gothic', sans-serif" font-size="64" font-weight="700">Free부터 Pro까지.</text>
+  <text x="100" y="444" fill="#625746" font-family="Arial, 'Malgun Gothic', sans-serif" font-size="25">무료 Free, Pro 월 3만 원.</text>
+  <rect x="96" y="512" width="314" height="48" rx="24" fill="#392D23"/>
+  <text x="122" y="544" fill="#FCF8EF" font-family="Arial, sans-serif" font-size="18" font-weight="600" letter-spacing=".3">COMPARE FREE &amp; PRO</text>
+  <circle cx="930" cy="315" r="166" fill="#F8F0E3" stroke="#D4C4A8" stroke-width="2"/>
+  <circle cx="930" cy="315" r="128" stroke="#E7D7BF" stroke-width="2" stroke-dasharray="4 12"/>
+  <path d="M930 185v45" stroke="#9A4B20" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="930" cy="170" r="17" fill="#EA580C"/>
+  <rect x="820" y="242" width="220" height="178" rx="48" fill="#FCF8EF" stroke="#392D23" stroke-width="12"/>
+  <path d="M820 300h-28m296 0h-28" stroke="#9A4B20" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="885" cy="315" r="16" fill="#EA580C"/>
+  <circle cx="975" cy="315" r="16" fill="#EA580C"/>
+  <path d="M890 365h80" stroke="#392D23" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="1073" cy="425" r="13" fill="#EA580C"/>
+</svg>

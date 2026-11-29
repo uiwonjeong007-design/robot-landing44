@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { createSiteMetadata } from "@/lib/site-metadata";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,11 +13,14 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "VibeCoding",
+export const metadata: Metadata = createSiteMetadata({
+  title: "VibeCoding — AI 에이전트와 만드는 인터랙티브 UI",
   description:
-    "A more native way to build in the AI era. 구현은 에이전트에 맡기고, 의도와 감각만으로 프로덕션 UI를 완성하세요.",
-};
+    "자연어로 아이디어와 감각을 설명하면 AI 에이전트가 인터랙티브 UI와 프로덕션 코드를 만듭니다. VibeCoding으로 Next.js, Tailwind CSS, 3D 경험을 완성해 보세요.",
+  path: "/",
+  image: "/og-vibecoding.png",
+  imageAlt: "VibeCoding — 생각의 감각을 프로덕션 UI로",
+});
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
