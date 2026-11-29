@@ -24,7 +24,7 @@ export function LandingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-950">
+    <div className="min-h-screen bg-[#f2eadb] text-slate-950">
       <Navbar onOpenAccess={() => openAccessModal()} />
 
       <main>

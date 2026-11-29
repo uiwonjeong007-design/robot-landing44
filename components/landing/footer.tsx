@@ -1,27 +1,28 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 
 interface FooterProps {
   onOpenAccess: () => void;
 }
 
 /**
- * Minimalist pure-white architectural footer for VibeCoding with site summary,
+ * Minimalist warm beige architectural footer for VibeCoding with site summary,
  * navigation links, company contact details, and copyright notice.
  */
 export function Footer({ onOpenAccess }: FooterProps) {
   return (
-    <footer className="border-t border-slate-200/80 bg-white">
+    <footer className="border-t border-[#d4c4a8] bg-[#f8f3e9]">
       <div className="mx-auto max-w-7xl px-6 pt-16 pb-12 lg:px-10 lg:pt-20">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-8">
           {/* Left: Brand & Site Description */}
           <div className="md:col-span-5">
-            <a
-              href="#top"
+            <Link
+              href="/"
               className="inline-flex items-center gap-2.5 text-[15px] font-semibold tracking-[-0.02em] text-slate-950"
             >
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-slate-200/90 bg-slate-950 text-white">
+              <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-slate-300 bg-slate-950 text-white">
                 <svg
                   viewBox="0 0 20 20"
                   fill="none"
@@ -39,7 +40,7 @@ export function Footer({ onOpenAccess }: FooterProps) {
                 </svg>
               </span>
               <span>VibeCoding</span>
-            </a>
+            </Link>
 
             <p className="mt-4 text-[15px] font-medium tracking-[-0.015em] text-slate-900">
               Elevate your development experience
@@ -57,28 +58,28 @@ export function Footer({ onOpenAccess }: FooterProps) {
             </h2>
             <ul className="mt-4 space-y-2.5 text-[13.5px] text-slate-600">
               <li>
-                <a
-                  href="#features"
+                <Link
+                  href="/#features"
                   className="transition-colors hover:text-slate-950"
                 >
                   Features
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#showcase"
+                <Link
+                  href="/#showcase"
                   className="transition-colors hover:text-slate-950"
                 >
                   Showcase
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#pricing"
+                <Link
+                  href="/pricing"
                   className="transition-colors hover:text-slate-950"
                 >
                   Pricing
-                </a>
+                </Link>
               </li>
               <li>
                 <button
@@ -137,7 +138,7 @@ export function Footer({ onOpenAccess }: FooterProps) {
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-slate-200/75 pt-7 text-[12.5px] text-slate-500 sm:flex-row sm:items-center">
+        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#d4c4a8] pt-7 text-[12.5px] text-slate-500 sm:flex-row sm:items-center">
           <p>Copyright © 2026 VibeCoding Inc. All rights reserved.</p>
           <a
             href="#top"

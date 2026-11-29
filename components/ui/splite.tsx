@@ -102,7 +102,7 @@ function DefaultErrorFallback({ className }: { className?: string }) {
         className,
       )}
     >
-      <div className="relative flex h-28 w-28 items-center justify-center rounded-full border border-slate-200/80 bg-white/80 shadow-sm">
+      <div className="relative flex h-28 w-28 items-center justify-center rounded-full border border-slate-200/80 bg-[#f8f3e9]/80 shadow-sm">
         <div className="h-16 w-16 rounded-full border border-blue-200/80 bg-blue-50/60" />
         <div className="absolute h-3 w-3 rounded-full bg-blue-500/80" />
       </div>

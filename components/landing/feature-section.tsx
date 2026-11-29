@@ -84,8 +84,8 @@ const TOKEN_CLASSES: Record<string, string> = {
   symbol: "text-slate-950 font-semibold",
   method: "text-blue-600 font-medium",
   key: "text-slate-700",
-  string: "text-slate-900 bg-blue-50/80 px-1 py-0.5 rounded",
-  punct: "text-slate-400",
+  string: "text-slate-900 bg-blue-100/70 px-1 py-0.5 rounded",
+  punct: "text-slate-500",
 };
 
 /**
@@ -124,7 +124,7 @@ export function FeatureSection() {
   return (
     <section
       id="features"
-      className="relative border-t border-slate-200/75 bg-white py-24 lg:py-32"
+      className="relative border-t border-[#d4c4a8] bg-[#f8f3e9] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
@@ -143,7 +143,7 @@ export function FeatureSection() {
             </p>
 
             {/* Three Core Capabilities */}
-            <ul className="mt-9 space-y-3" aria-label="핵심 기능">
+            <ul className="mt-9 space-y-3.5" aria-label="핵심 기능">
               {FEATURE_ITEMS.map((item) => {
                 const isActive = item.id === activeFeatureId;
                 return (
@@ -154,8 +154,8 @@ export function FeatureSection() {
                       onMouseEnter={() => setActiveFeatureId(item.id)}
                       className={`w-full rounded-2xl border p-4 text-left transition-all duration-200 ${
                         isActive
-                          ? "border-slate-300/90 bg-slate-50/90 shadow-[0_6px_20px_-12px_rgba(15,23,42,0.14)]"
-                          : "border-transparent bg-white hover:border-slate-200/80 hover:bg-slate-50/50"
+                          ? "border-[#9c8767] bg-[#fcf9f2] shadow-[0_10px_26px_-14px_rgba(41,38,32,0.2)] ring-1 ring-[#9c8767]/20"
+                          : "border-[#d4c4a8] bg-[#f5efe2] hover:border-[#b5a080] hover:bg-[#fcf9f2]/75"
                       }`}
                     >
                       <div className="flex items-center justify-between gap-3">
@@ -163,8 +163,8 @@ export function FeatureSection() {
                           <span
                             className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border transition-colors ${
                               isActive
-                                ? "border-blue-500/40 bg-blue-50 text-blue-600"
-                                : "border-slate-200 bg-white text-slate-400"
+                                ? "border-blue-400 bg-blue-50 text-blue-600"
+                                : "border-[#c9b79a] bg-[#fcf9f2] text-slate-500"
                             }`}
                           >
                             <svg
@@ -190,11 +190,11 @@ export function FeatureSection() {
                           className={`h-1.5 w-1.5 rounded-full transition-opacity ${
                             isActive
                               ? "bg-blue-500 opacity-100"
-                              : "bg-slate-300 opacity-0"
+                              : "bg-slate-400 opacity-0"
                           }`}
                         />
                       </div>
-                      <p className="mt-2 pl-9 text-[13.5px] leading-[1.6] text-slate-600">
+                      <p className="mt-2.5 border-t border-[#e5dac6] pt-2.5 pl-9 text-[13.5px] leading-[1.6] text-slate-600">
                         {item.detail}
                       </p>
                     </button>
@@ -206,32 +206,32 @@ export function FeatureSection() {
 
           {/* Right Column: Interactive Code Editor Visual (#showcase) */}
           <div id="showcase" className="scroll-mt-24 lg:col-span-7">
-            <Card className="relative overflow-hidden rounded-[24px] border border-slate-200/90 bg-slate-50/75 p-2 shadow-[0_28px_80px_-28px_rgba(15,23,42,0.12)]">
-              <Spotlight size={280} fill="rgba(147, 197, 253, 0.22)" />
+            <Card className="relative overflow-hidden rounded-[24px] border border-[#c9b79a] bg-[#ede3d2] p-2.5 shadow-[0_28px_80px_-28px_rgba(41,38,32,0.18)]">
+              <Spotlight size={280} fill="rgba(188, 137, 84, 0.18)" />
 
-              <div className="relative z-10 overflow-hidden rounded-[18px] border border-slate-200/80 bg-white">
+              <div className="relative z-10 overflow-hidden rounded-[18px] border border-[#c9b79a] bg-[#fcf9f2]">
                 {/* Editor Top Chrome */}
-                <div className="flex items-center justify-between border-b border-slate-100 bg-slate-50/70 px-5 py-3.5">
+                <div className="flex items-center justify-between border-b border-[#d4c4a8] bg-[#f4ecdd] px-5 py-3.5">
                   <div className="flex items-center gap-4">
                     <div className="flex items-center gap-1.5" aria-hidden="true">
+                      <span className="h-2.5 w-2.5 rounded-full bg-slate-400" />
                       <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-slate-200" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-slate-200" />
+                      <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
                     </div>
-                    <span className="font-mono text-[12px] font-medium text-slate-600">
+                    <span className="border-l border-[#d4c4a8] pl-4 font-mono text-[12px] font-medium text-slate-700">
                       intent.agent.ts
                     </span>
                   </div>
 
                   <div className="flex items-center gap-2.5">
-                    <span className="hidden items-center gap-1.5 rounded-full border border-blue-200/80 bg-blue-50/80 px-2.5 py-0.5 text-[11px] font-medium text-blue-700 sm:inline-flex">
+                    <span className="hidden items-center gap-1.5 rounded-full border border-[#cfa87b] bg-blue-50 px-2.5 py-0.5 text-[11px] font-medium text-blue-700 sm:inline-flex">
                       <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
                       Agent Ready
                     </span>
                     <button
                       type="button"
                       onClick={handleCopy}
-                      className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-950"
+                      className="rounded-md border border-[#c9b79a] bg-[#fcf9f2] px-2.5 py-1 text-[11px] font-medium text-slate-700 transition-colors hover:border-slate-400 hover:text-slate-950"
                     >
                       {copied ? "Copied" : "Copy"}
                     </button>
@@ -244,7 +244,7 @@ export function FeatureSection() {
                     <code>
                       {CODE_LINES.map((line) => (
                         <div key={line.num} className="flex items-baseline gap-5">
-                          <span className="w-5 shrink-0 text-right text-[12px] text-slate-300 select-none">
+                          <span className="w-8 shrink-0 border-r border-[#e2d4bd] pr-3 text-right text-[12px] text-slate-400 select-none">
                             {line.num}
                           </span>
                           <span className="whitespace-pre">
@@ -264,14 +264,14 @@ export function FeatureSection() {
                 </div>
 
                 {/* Synced Output Status Strip */}
-                <div className="flex flex-col justify-between gap-2 border-t border-slate-100 bg-slate-50/60 px-5 py-3.5 sm:flex-row sm:items-center">
+                <div className="flex flex-col justify-between gap-2 border-t border-[#d4c4a8] bg-[#f4ecdd] px-5 py-3.5 sm:flex-row sm:items-center">
                   <div className="flex items-center gap-2 text-[12px] text-slate-600">
                     <span className="h-2 w-2 rounded-full bg-blue-500" />
-                    <span className="font-medium text-slate-900">
+                    <span className="font-medium text-slate-950">
                       {activeFeature.title}
                     </span>
                   </div>
-                  <span className="font-mono text-[11.5px] text-slate-500">
+                  <span className="font-mono text-[11.5px] text-slate-600">
                     {activeFeature.runtimeNote}
                   </span>
                 </div>

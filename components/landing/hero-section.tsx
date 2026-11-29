@@ -47,19 +47,19 @@ function HeroSplineLoading() {
 }
 
 /**
- * First-screen Hero section pairing pure-white typography and Canvas particle text
+ * First-screen Hero section pairing warm beige typography and Canvas particle text
  * with an interactive Spline 3D robot centerpiece.
  */
 export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
   return (
     <section
       id="top"
-      className="relative flex min-h-screen items-center overflow-hidden bg-white pt-24 pb-16 lg:pt-28 lg:pb-20"
+      className="relative flex min-h-screen items-center overflow-hidden bg-[#f8f3e9] pt-24 pb-16 lg:pt-28 lg:pb-20"
     >
-      {/* Subtle architectural hairline atmosphere on pure white */}
+      {/* Subtle architectural hairline atmosphere in warm beige */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(ellipse_65%_55%_at_72%_0%,rgba(219,234,254,0.38),transparent)]"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(ellipse_65%_55%_at_72%_0%,rgba(214,190,156,0.30),transparent)]"
       />
 
       <div className="relative mx-auto w-full max-w-7xl px-6 lg:px-10">
@@ -67,7 +67,7 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
           {/* Left Content */}
           <div className="relative z-10 max-w-2xl lg:col-span-6">
             {/* Release Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-slate-200/90 bg-white/95 px-3.5 py-1.5 text-[12px] font-medium tracking-[-0.01em] text-slate-700 shadow-[0_1px_2px_rgba(15,23,42,0.04)] backdrop-blur-xs">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#c9b79a] bg-[#fcf9f2]/95 px-3.5 py-1.5 text-[12px] font-medium tracking-[-0.01em] text-slate-700 shadow-[0_1px_2px_rgba(41,38,32,0.06)] backdrop-blur-xs">
               <span className="h-1.5 w-1.5 rounded-full bg-blue-500" />
               <span>VibeCoding 2.0 is Here</span>
             </div>
@@ -86,12 +86,12 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
               전달하세요. 아름답고 완벽한 코드를 즉시 만들어보세요.
             </p>
 
-            {/* Primary & Secondary CTAs (solid obsidian & clean white, zero gradients) */}
+            {/* Primary and secondary CTAs keep the original restrained contrast. */}
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <button
                 type="button"
                 onClick={onStartCoding}
-                className="group inline-flex items-center gap-2.5 rounded-full bg-slate-950 px-6 py-3.5 text-[14.5px] font-medium tracking-[-0.01em] text-white shadow-[0_1px_2px_rgba(15,23,42,0.08)] transition-all duration-200 hover:bg-slate-800"
+                className="group inline-flex items-center gap-2.5 rounded-full bg-slate-950 px-6 py-3.5 text-[14.5px] font-medium tracking-[-0.01em] text-white shadow-[0_1px_2px_rgba(41,38,32,0.08)] transition-all duration-200 hover:bg-slate-800"
               >
                 <span>Start Vibe Coding</span>
                 <svg
@@ -113,7 +113,7 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
               <button
                 type="button"
                 onClick={onWatchDemo}
-                className="inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-6 py-3.5 text-[14.5px] font-medium tracking-[-0.01em] text-slate-900 transition-all duration-200 hover:border-slate-300 hover:bg-slate-50"
+                className="inline-flex items-center gap-2.5 rounded-full border border-[#c9b79a] bg-[#fcf9f2] px-6 py-3.5 text-[14.5px] font-medium tracking-[-0.01em] text-slate-900 transition-all duration-200 hover:border-slate-400 hover:bg-slate-100"
               >
                 <span className="flex h-5 w-5 items-center justify-center rounded-full bg-slate-100 text-slate-800">
                   <svg
@@ -130,7 +130,7 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
             </div>
 
             {/* Bottom Native Era Tagline */}
-            <div className="mt-12 max-w-[440px] border-t border-slate-200/75 pt-7">
+            <div className="mt-12 max-w-[440px] border-t border-[#d4c4a8] pt-7">
               <p className="text-[13px] font-semibold tracking-[-0.01em] text-slate-900">
                 A more native way to build in the AI era
               </p>
@@ -142,17 +142,17 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
 
           {/* Right Content (Desktop centerpiece) / Subtle Atmospheric Background Overlay (Mobile) */}
           <div className="pointer-events-none absolute -inset-x-6 -top-10 -bottom-10 z-0 opacity-[0.16] [mask-image:radial-gradient(ellipse_at_68%_40%,black_20%,transparent_76%)] lg:pointer-events-auto lg:relative lg:inset-auto lg:z-10 lg:col-span-6 lg:h-[580px] lg:opacity-100 lg:[mask-image:none] xl:h-[630px]">
-            <div className="relative h-full w-full overflow-hidden lg:rounded-[28px] lg:border lg:border-slate-200/90 lg:bg-[#0A0D14] lg:shadow-[0_32px_90px_-28px_rgba(15,23,42,0.18)]">
+            <div className="relative h-full w-full overflow-hidden lg:rounded-[28px] lg:border lg:border-[#c9b79a] lg:bg-[#211e19] lg:shadow-[0_32px_90px_-28px_rgba(41,38,32,0.22)]">
               <Spotlight
                 className="hidden lg:block"
                 size={340}
-                fill="rgba(147, 197, 253, 0.16)"
+                fill="rgba(188, 137, 84, 0.14)"
               />
 
               {/* Subtle architectural grid lines inside desktop 3D stage */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(to_right,rgba(148,163,184,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.06)_1px,transparent_1px)] bg-[size:48px_48px] lg:block"
+                className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(to_right,rgba(210,194,167,0.09)_1px,transparent_1px),linear-gradient(to_bottom,rgba(210,194,167,0.09)_1px,transparent_1px)] bg-[size:48px_48px] lg:block"
               />
 
               <SplineScene
@@ -172,10 +172,10 @@ export function HeroSection({ onStartCoding, onWatchDemo }: HeroSectionProps) {
             </div>
           </div>
 
-          {/* Mobile white readability veil above the subtle Spline background overlay */}
+          {/* Mobile beige readability veil above the subtle Spline background overlay */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 z-[2] bg-gradient-to-b from-white/75 via-white/60 to-white/95 lg:hidden"
+            className="pointer-events-none absolute inset-0 z-[2] bg-gradient-to-b from-[#f2eadb]/75 via-[#f2eadb]/60 to-[#f2eadb]/95 lg:hidden"
           />
         </div>
       </div>

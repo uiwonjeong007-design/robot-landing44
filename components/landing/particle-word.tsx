@@ -250,10 +250,10 @@ export function ParticleWord({
 
         if (p.alpha < 0.03) continue;
 
-        // Interpolate between deep slate (#0F172A) and restrained silver-blue (#3B82F6)
-        const r = Math.round(15 + (59 - 15) * p.accent);
-        const g = Math.round(23 + (130 - 23) * p.accent);
-        const b = Math.round(42 + (246 - 42) * p.accent);
+        // Render crisp orange typography (#EA580C) with warm amber highlight (#FB923C) on motion.
+        const r = Math.round(234 + (251 - 234) * p.accent);
+        const g = Math.round(88 + (146 - 88) * p.accent);
+        const b = Math.round(12 + (60 - 12) * p.accent);
 
         ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${p.alpha})`;
         ctx.beginPath();
@@ -335,7 +335,7 @@ export function ParticleWord({
       {/* Crisp static fallback before canvas initialization or when reduced motion is enabled */}
       <span
         aria-hidden="true"
-        className={`pointer-events-none font-bold tracking-[-0.035em] text-slate-950 transition-opacity duration-300 ${
+        className={`pointer-events-none font-bold tracking-[-0.035em] text-[#ea580c] transition-opacity duration-300 ${
           canvasReady && !reducedMotion ? "opacity-0" : "opacity-100"
         }`}
       >
