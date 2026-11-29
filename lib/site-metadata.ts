@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 
 const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-const siteOrigin = configuredSiteUrl
-  ? new URL(configuredSiteUrl.endsWith("/") ? configuredSiteUrl : `${configuredSiteUrl}/`)
-  : undefined;
+const siteUrl = configuredSiteUrl || "https://vibecoding.dev";
+const siteOrigin = new URL(
+  siteUrl.endsWith("/") ? siteUrl : `${siteUrl}/`,
+);
 
 interface SiteMetadataOptions {
   title: string;
@@ -20,39 +21,35 @@ export function createSiteMetadata({
   image,
   imageAlt,
 }: SiteMetadataOptions): Metadata {
-  const canonicalUrl = siteOrigin ? new URL(path, siteOrigin) : undefined;
-  const imageUrl = siteOrigin ? new URL(image, siteOrigin) : undefined;
+  const canonicalUrl = new URL(path, siteOrigin);
+  const imageUrl = new URL(image, siteOrigin);
 
   return {
-    ...(siteOrigin ? { metadataBase: siteOrigin } : {}),
+    metadataBase: siteOrigin,
     title,
     description,
-    ...(canonicalUrl ? { alternates: { canonical: canonicalUrl } } : {}),
+    alternates: { canonical: canonicalUrl },
     openGraph: {
       title,
       description,
       siteName: "VibeCoding",
       locale: "ko_KR",
       type: "website",
-      ...(canonicalUrl ? { url: canonicalUrl } : {}),
-      ...(imageUrl
-        ? {
-            images: [
-              {
-                url: imageUrl,
-                width: 1200,
-                height: 630,
-                alt: imageAlt,
-              },
-            ],
-          }
-        : {}),
+      url: canonicalUrl,
+      images: [
+        {
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+          alt: imageAlt,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      ...(imageUrl ? { images: [imageUrl] } : {}),
+      images: [imageUrl],
     },
   };
 }
